@@ -1,7 +1,7 @@
 <div align="center">
 
 # Linux Freelancing Training 🐧
-### Hands-On Linux System Administration Training for Freelancers
+### Best Linux Freelancing Training Online Worldwide
 
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main)
 [![Website](https://img.shields.io/badge/website-schooloffreelancing.com-0024ED)](https://www.schooloffreelancing.com/)
