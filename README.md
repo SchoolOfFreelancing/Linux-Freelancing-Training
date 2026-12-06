@@ -1,10 +1,10 @@
 <div align="center">
 
 # Linux Freelancing Training 🐧
-### Best Linux Freelancing Training Online Worldwide
+### Build an international freelancing career in Linux System Administration
 
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main)
-[![Website](https://img.shields.io/badge/website-schooloffreelancing.com-0024ED)](https://www.schooloffreelancing.com/)
+[![Website](https://img.shields.io/badge/website-schooloffreelancing.com-0024ED)](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
 
 </div>
 
@@ -13,8 +13,9 @@
 ## 📋 Table of Contents
 
 - [Program Overview](#-program-overview)
-- [Guaranteed Income Conditions](#-guaranteed-income-conditions)
-- [Training Details](#-training-details)
+- [Key Takeaways](#-key-takeaways)
+- [You'll Leave With](#-youll-leave-with)
+- [Guaranteed Minimum Income (GMI) Conditions](#-guaranteed-minimum-income-gmi-conditions)
 - [System & Participation Requirements](#-system--participation-requirements)
 - [Training Pipeline (90 Sessions)](#-training-pipeline-90-sessions)
 - [Payment Options](#-payment-options)
@@ -22,38 +23,53 @@
 - [Digital Presence](#-digital-presence)
 - [Get Started](#-get-started)
 - [Frequently Asked Questions](#-frequently-asked-questions)
-- [Structured Data (Schema.org)](#-structured-data-schemaorg)
 
 ---
 
 ## 🎓 Program Overview
 
-**Linux Freelancing Training** is a 100% hands-on, practical program that takes participants through real Linux system administration work, structured specifically to prepare them for paid freelance jobs on Guru, Freelancer, and Upwork. This is not a certificate course — it is a **guaranteed-income-track** program tied to marketplace bidding and direct client acquisition.
+Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.
 
 **[↑ Back to top](#-table-of-contents)**
 
 ---
 
-## ✅ Guaranteed Income Conditions
+## 📌 Key Takeaways
 
-Guaranteed income is based on two conditions:
-
-1. **Full attendance.** Attend all training regularly. Do not leave training due to personal issues or technical glitches.
-2. **Active marketplace bidding.** Purchase the necessary bids/connects on the freelance marketplace to apply for jobs.
-
-**[↑ Back to top](#-table-of-contents)**
-
----
-
-## 📌 Training Details
-
-| Detail | Value |
+| Aspect | Detail |
 |---|---|
-| Program | Linux Freelancing Training |
-| Format | Hands-on, practical training |
-| Duration | 180 hours over 6 months |
-| Fee | $600 |
-| Target Marketplaces | Guru, Freelancer, Upwork |
+| Price | $599 USD, one-time fee for all 90 live sessions |
+| Duration | 6 months: 90 hands-on live sessions (180 training hours) |
+| Format | 100% live, freelancer-led online training. No pre-recorded videos |
+| Learning path | Sessions 1–25: Foundation → 26–50: Security → 51–75: Hosting & DevOps → 76–90: Marketplace launch, first proposal and outreach |
+| Covers | Deploying real-world Ubuntu Linux server projects, building a portfolio, and marketing your services to win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages |
+| Best for | Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career |
+| Prerequisites | Ubuntu Desktop PC (24.04/26.04 LTS), a DigitalOcean VPS, a domain, and verified freelance marketplace, LinkedIn, and GitHub profiles |
+| Instructor | Karim (Masum), Founder & Lead Instructor, Government-Verified Freelancer |
+| GMI eligibility | Applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See [Training Rules](https://schooloffreelancing.com/legal/training-rules) |
+
+**[↑ Back to top](#-table-of-contents)**
+
+---
+
+## 🎯 You'll Leave With
+
+1. Hands-on experience deploying, hardening, and maintaining production Linux server environments.
+2. A strong project portfolio proving your deployment and system administration skills.
+3. Professional habits for server troubleshooting, routine maintenance, and client support.
+
+**[↑ Back to top](#-table-of-contents)**
+
+---
+
+## ✅ Guaranteed Minimum Income (GMI) Conditions
+
+Guaranteed Minimum Income (GMI) applies only when both conditions are met:
+
+1. **Full attendance.** Attend all live sessions regularly and participate actively. Do not leave the training due to personal issues or technical glitches.
+2. **Active marketplace bidding.** Purchase the bids/connects needed to apply for relevant projects on freelance marketplaces.
+
+All conditions in the [Training Rules](https://schooloffreelancing.com/legal/training-rules) apply.
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -69,8 +85,9 @@ Guaranteed income is based on two conditions:
 
 **Participation:**
 - Reliable fiber-optic internet connection
-- Real IP address or server access
-- Registered domain
+- [DigitalOcean VPS](https://digitalocean.com/)
+- Registered domain or subdomain
+- Verified freelance marketplace, LinkedIn, and GitHub profiles
 - Valid government-issued ID
 - Portable device for instant client communication
 
@@ -80,7 +97,16 @@ Guaranteed income is based on two conditions:
 
 ## 🗂 Training Pipeline (90 Sessions)
 
-180 hours delivered across 90 sessions over 6 months (~15 sessions/month). Click a month to expand its session links.
+90 live sessions over 6 months (2 hours each, 180 training hours), in four stages:
+
+| Sessions | Stage |
+|---|---|
+| 1–25 | Ubuntu Server and command-line mastery |
+| 26–50 | Production server security and hardening |
+| 51–75 | Web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring) |
+| 76–90 | Freelance launch and client acquisition, including your first marketplace proposals |
+
+Click a month to expand its session links.
 
 <details>
 <summary><strong>Month 1 — Sessions 01–15</strong></summary>
@@ -210,7 +236,7 @@ Guaranteed income is based on two conditions:
 
 **Enrollment requirement:** Trainees must complete 100% of the program and achieve their first income through marketplaces or direct clients. Before enrolling, confirm this training aligns with your freelancing goals and that you are prepared for remote learning.
 
-Ready to succeed on leading freelance marketplaces? [Join this training](https://forms.gle/hkyz9uR2Z8WVPUPH7).
+Ready to build your freelancing career? [Join this training](https://forms.gle/hkyz9uR2Z8WVPUPH7).
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -221,6 +247,8 @@ Ready to succeed on leading freelance marketplaces? [Join this training](https:/
 - [PayPal](https://www.paypal.com/ncp/payment/J5F7BS5QZMWGJ)
 - [bKash](https://shop.bkash.com/school-of-freelancing018907576/pay/bdt60000/cLNdZh)
 - [Wise](https://www.wise.com/)
+
+See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -257,8 +285,9 @@ Ready to succeed on leading freelance marketplaces? [Join this training](https:/
 
 ## 🚀 Get Started
 
-- 📱 [WhatsApp](https://wa.me/8801748973769)
-- ✈️ [Telegram](https://t.me/SchoolOfFreelancingTraining)
+- ✈️ [Enroll via Telegram](https://t.me/SchoolOfFreelancingTraining)
+- 📱 [Ask a question on WhatsApp](https://wa.me/8801748973769)
+- 📚 [Course page](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -266,21 +295,19 @@ Ready to succeed on leading freelance marketplaces? [Join this training](https:/
 
 ## ❓ Frequently Asked Questions
 
-**What is Linux Freelancing Training?**
-A hands-on, practical Linux system administration program designed to prepare participants for paid freelance work on Guru, Freelancer, and Upwork, delivered over 180 hours across 6 months.
+**What is this training, who is it for, and what does it cost?**
+It is a 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for $599 USD, one-time. Beginners comfortable with any operating system learn to deploy, secure, and maintain production Ubuntu Linux servers and win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages. Taught by Karim (Masum), Founder & Lead Instructor of School Of Freelancing. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
 
-**How much does Linux Freelancing Training cost?**
-The program fee is $600, covering the full 180-hour, 90-session curriculum.
+**What do I need before starting?**
+A PC running Ubuntu Desktop (24.04 or 26.04 LTS) with at least a 64-bit 4 GHz dual-core processor, 8 GB RAM (16 GB recommended), 200 GB free disk space, and fiber-optic internet. You also need a DigitalOcean VPS, a domain or subdomain, and verified freelance marketplace, LinkedIn, and GitHub profiles.
 
-**Is income guaranteed after completing the training?**
-Guaranteed income depends on two conditions: full, regular attendance throughout the program, and actively purchasing bids/connects to apply for jobs on freelance marketplaces.
+**What will I learn?**
+The 90 live sessions follow four stages: Sessions 1–25 Ubuntu Server and command-line mastery; Sessions 26–50 production server security and hardening; Sessions 51–75 web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring); Sessions 76–90 freelance launch and client acquisition, including your first marketplace proposals. You finish with hands-on production experience and a project portfolio that proves it.
 
-**What hardware do I need to join?**
-An Ubuntu Desktop (24.04/26.04 LTS) machine with a 64-bit dual-core 4 GHz processor, minimum 8 GB RAM (16 GB recommended), and at least 200 GB free disk space, plus a reliable fiber-optic internet connection.
+**What does GMI mean, and who qualifies?**
+Guaranteed Minimum Income (GMI) applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See the [Training Rules](https://schooloffreelancing.com/legal/training-rules).
 
 **How do I enroll?**
-Contact via [WhatsApp](https://wa.me/8801748973769) or [Telegram](https://t.me/SchoolOfFreelancingTraining), or [join directly](https://www.schooloffreelancing.com/register/).
+Contact us via [Telegram](https://t.me/SchoolOfFreelancingTraining) or [WhatsApp](https://wa.me/8801748973769), or [join directly](https://www.schooloffreelancing.com/register/).
 
 **[↑ Back to top](#-table-of-contents)**
-
----
