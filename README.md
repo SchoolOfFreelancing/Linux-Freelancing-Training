@@ -1,7 +1,7 @@
 <div align="center">
 
 # Linux Freelancing Training 🐧
-### Build an international freelancing career in Linux System Administration
+### Learn practical Linux system administration for global freelance work
 
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main)
 [![Website](https://img.shields.io/badge/website-schooloffreelancing.com-0024ED)](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
@@ -15,7 +15,6 @@
 - [Program Overview](#-program-overview)
 - [Key Takeaways](#-key-takeaways)
 - [You'll Leave With](#-youll-leave-with)
-- [Guaranteed Minimum Income (GMI) Conditions](#-guaranteed-minimum-income-gmi-conditions)
 - [System & Participation Requirements](#-system--participation-requirements)
 - [Training Pipeline (90 Sessions)](#-training-pipeline-90-sessions)
 - [Payment Options](#-payment-options)
@@ -28,7 +27,7 @@
 
 ## 🎓 Program Overview
 
-Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and secure high-value projects via freelance marketplaces, LinkedIn, and tech company career pages.
+Build practical Linux system administration skills for real-world freelancing through 100% live, instructor-led training. Across six months and 90 hands-on sessions, work with stable Ubuntu Linux and learn to deploy, secure, troubleshoot, automate, monitor, back up, and migrate production server environments. Build practical experience and a portfolio that helps demonstrate your ability to deliver Linux services to clients worldwide.
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -38,15 +37,15 @@ Build an international freelancing career in Linux System Administration with 10
 
 | Aspect | Detail |
 |---|---|
-| Price | $599 USD, one-time fee for all 90 live sessions |
-| Duration | 6 months: 90 hands-on live sessions (180 training hours) |
-| Format | 100% live, freelancer-led online training. No pre-recorded videos |
-| Learning path | Sessions 1–25: Foundation → 26–50: Security → 51–75: Hosting & DevOps → 76–90: Marketplace launch, first proposal and outreach |
-| Covers | Deploying real-world Ubuntu Linux server projects, building a portfolio, and marketing your services to win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages |
-| Best for | Beginners comfortable with any operating system who want hands-on Linux system administration skills and a freelance career |
-| Prerequisites | Ubuntu Desktop PC (24.04/26.04 LTS), a DigitalOcean VPS, a domain, and verified freelance marketplace, LinkedIn, and GitHub profiles |
-| Instructor | Karim (Masum), Founder & Lead Instructor, Government-Verified Freelancer |
-| GMI eligibility | Applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See [Training Rules](https://schooloffreelancing.com/legal/training-rules) |
+| Price | $599 USD, one-time investment |
+| Duration | 6 months: 90 hands-on intensive sessions (180 training hours) |
+| Format | 100% live, instructor-led online training. No pre-recorded videos |
+| Learning focus | Ubuntu Linux administration, production deployment, security hardening, troubleshooting, automation, monitoring, backups, and migrations |
+| Covers | Production deployment of real-world Linux server projects and practical strategies for presenting services to clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube |
+| Best for | Beginners and aspiring freelancers who are comfortable using a computer and want project-based Linux system administration skills |
+| Prerequisites | DigitalOcean account, a domain or subdomain, verified freelance marketplace profiles, a stable fiber-optic internet connection, and a mobile messaging device |
+| Instructor | Karim (Masum), Founder & Lead Instructor of School of Freelancing |
+
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -62,34 +61,15 @@ Build an international freelancing career in Linux System Administration with 10
 
 ---
 
-## ✅ Guaranteed Minimum Income (GMI) Conditions
-
-Guaranteed Minimum Income (GMI) applies only when both conditions are met:
-
-1. **Full attendance.** Attend all live sessions regularly and participate actively. Do not leave the training due to personal issues or technical glitches.
-2. **Active marketplace bidding.** Purchase the bids/connects needed to apply for relevant projects on freelance marketplaces.
-
-All conditions in the [Training Rules](https://schooloffreelancing.com/legal/training-rules) apply.
-
-**[↑ Back to top](#-table-of-contents)**
-
----
-
 ## 💻 System & Participation Requirements
-
-**Hardware:**
-- Ubuntu Desktop (24.04 / 26.04 LTS)
-- 64-bit dual-core processor (4 GHz)
-- Minimum 8 GB RAM (16 GB recommended)
-- At least 200 GB available disk space
 
 **Participation:**
 - Reliable fiber-optic internet connection
-- [DigitalOcean VPS](https://digitalocean.com/)
-- Registered domain or subdomain
-- Verified freelance marketplace, LinkedIn, and GitHub profiles
-- Valid government-issued ID
-- Portable device for instant client communication
+- [DigitalOcean account](https://digitalocean.com/) and access to a VPS
+- A registered domain or subdomain
+- Verified profiles on relevant freelance marketplaces
+- A mobile messaging device for continuous, client-ready communication
+- Stable fiber-optic internet connection for uninterrupted live sessions
 
 **[↑ Back to top](#-table-of-contents)**
 
@@ -234,8 +214,6 @@ Click a month to expand its session links.
 
 </details>
 
-**Enrollment requirement:** Trainees must complete 100% of the program and achieve their first income through marketplaces or direct clients. Before enrolling, confirm this training aligns with your freelancing goals and that you are prepared for remote learning.
-
 Ready to build your freelancing career? [Join this training](https://forms.gle/hkyz9uR2Z8WVPUPH7).
 
 **[↑ Back to top](#-table-of-contents)**
@@ -296,18 +274,15 @@ See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for
 ## ❓ Frequently Asked Questions
 
 **What is this training, who is it for, and what does it cost?**
-It is a 100% live, freelancer-led online course with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for $599 USD, one-time. Beginners comfortable with any operating system learn to deploy, secure, and maintain production Ubuntu Linux servers and win high-value international clients through freelance marketplaces, LinkedIn, and tech company career pages. Taught by Karim (Masum), Founder & Lead Instructor of School Of Freelancing. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
+It is a 100% live, instructor-led online program with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for a one-time investment of $599 USD. Learners work with Ubuntu Linux and practice production server deployment, security, troubleshooting, automation, monitoring, backups, and migrations. The program also covers presenting Linux services to potential clients through freelance marketplaces and professional channels. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
 
 **What do I need before starting?**
-A PC running Ubuntu Desktop (24.04 or 26.04 LTS) with at least a 64-bit 4 GHz dual-core processor, 8 GB RAM (16 GB recommended), 200 GB free disk space, and fiber-optic internet. You also need a DigitalOcean VPS, a domain or subdomain, and verified freelance marketplace, LinkedIn, and GitHub profiles.
+You need a DigitalOcean account, a domain or subdomain, verified freelance marketplace profiles, a mobile messaging device, and a stable fiber-optic internet connection. Training uses Ubuntu Linux; specific setup guidance is provided during the program.
 
 **What will I learn?**
-The 90 live sessions follow four stages: Sessions 1–25 Ubuntu Server and command-line mastery; Sessions 26–50 production server security and hardening; Sessions 51–75 web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring); Sessions 76–90 freelance launch and client acquisition, including your first marketplace proposals. You finish with hands-on production experience and a project portfolio that proves it.
-
-**What does GMI mean, and who qualifies?**
-Guaranteed Minimum Income (GMI) applies only with 100% attendance, active participation, and purchase of the bids/connects needed to apply for projects. See the [Training Rules](https://schooloffreelancing.com/legal/training-rules).
+The 90 live sessions build practical skills in Ubuntu Linux system administration, production deployment, security hardening, troubleshooting, automation, monitoring, backups, and migrations. The focus is on real-world server work and developing evidence of practical experience for prospective clients.
 
 **How do I enroll?**
-Contact us via [Telegram](https://t.me/SchoolOfFreelancingTraining) or [WhatsApp](https://wa.me/8801748973769), or [join directly](https://www.schooloffreelancing.com/register/).
+Contact us via [Telegram](https://t.me/SchoolOfFreelancingTraining) or [WhatsApp](https://wa.me/8801748973769), or [join directly](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training).
 
 **[↑ Back to top](#-table-of-contents)**
