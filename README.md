@@ -1,92 +1,67 @@
 <div align="center">
 
 # Linux Freelancing Training 🐧
-### Learn practical Linux system administration for global freelance work
 
-[![CircleCI](https://dl.circleci.com/status-badge/img/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/SchoolOfFreelancing/Freelancing-On-Linux/tree/main)
-[![Website](https://img.shields.io/badge/website-schooloffreelancing.com-0024ED)](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+### Learn Linux. Run Production Servers. Freelance Globally.
+
+[![Training Page](https://img.shields.io/badge/Official_Training_Page-School_of_Freelancing-0024ED)](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+
+**A six-month, live, hands-on Linux System Administration program.**
 
 </div>
 
 ---
 
-## 📋 Table of Contents
+## About the Program
 
-- [Program Overview](#-program-overview)
-- [Key Takeaways](#-key-takeaways)
-- [You'll Leave With](#-youll-leave-with)
-- [System & Participation Requirements](#-system--participation-requirements)
-- [Training Pipeline (90 Sessions)](#-training-pipeline-90-sessions)
-- [Payment Options](#-payment-options)
-- [Student Success Story](#-student-success-story)
-- [Digital Presence](#-digital-presence)
-- [Get Started](#-get-started)
-- [Frequently Asked Questions](#-frequently-asked-questions)
+Build an international freelancing career in Linux System Administration with 100% live, freelancer-led training. Over six months, deploy open-source apps, secure and maintain production-ready Ubuntu servers, and create a project portfolio with screenshots and videos to showcase your skills. Learn to market your services, win international clients, and pursue high-value projects through freelance marketplaces, LinkedIn, and tech company career pages.
 
----
+## Program at a Glance
 
-## 🎓 Program Overview
-
-Build practical Linux system administration skills for real-world freelancing through 100% live, instructor-led training. Across six months and 90 hands-on sessions, work with stable Ubuntu Linux and learn to deploy, secure, troubleshoot, automate, monitor, back up, and migrate production server environments. Build practical experience and a portfolio that helps demonstrate your ability to deliver Linux services to clients worldwide.
-
-**[↑ Back to top](#-table-of-contents)**
-
----
-
-## 📌 Key Takeaways
-
-| Aspect | Detail |
+| Detail | Program Information |
 |---|---|
-| Price | $599 USD, one-time investment |
-| Duration | 6 months: 90 hands-on intensive sessions (180 training hours) |
-| Format | 100% live, instructor-led online training. No pre-recorded videos |
-| Learning focus | Ubuntu Linux administration, production deployment, security hardening, troubleshooting, automation, monitoring, backups, and migrations |
-| Covers | Production deployment of real-world Linux server projects and practical strategies for presenting services to clients on Upwork, Freelancer, Guru, LinkedIn, and YouTube |
-| Best for | Beginners and aspiring freelancers who are comfortable using a computer and want project-based Linux system administration skills |
-| Prerequisites | DigitalOcean account, a domain or subdomain, verified freelance marketplace profiles, a stable fiber-optic internet connection, and a mobile messaging device |
-| Instructor | Karim (Masum), Founder & Lead Instructor of School of Freelancing |
+| Investment | **$599 USD** — one-time fee for all 90 live sessions |
+| Duration | **6 months** |
+| Sessions | **90 hands-on live sessions** |
+| Training hours | **180 hours** (2 hours per session) |
+| Delivery | 100% live, freelancer-led online training |
+| Recordings | No pre-recorded videos |
+| Main platform | Ubuntu Linux |
+| Instructor | Karim (Masum), Founder & Lead Instructor, Government-Verified Freelancer |
 
+## What You Will Learn
 
-**[↑ Back to top](#-table-of-contents)**
+The program follows a practical learning path:
 
----
+1. **Sessions 1–25 — Foundation:** Build your Linux and Ubuntu server administration foundation.
+2. **Sessions 26–50 — Security:** Secure and harden production Linux servers.
+3. **Sessions 51–75 — Hosting & DevOps:** Work with hosting and infrastructure projects, including web hosting, containers, and related server technologies.
+4. **Sessions 76–90 — Freelancing:** Prepare to market your services, approach clients, and launch your freelance journey.
 
-## 🎯 You'll Leave With
+Training focuses on deploying real-world Ubuntu Linux server projects, building a portfolio, and marketing your services through freelance marketplaces, LinkedIn, and tech company career pages.
 
-1. Hands-on experience deploying, hardening, and maintaining production Linux server environments.
-2. A strong project portfolio proving your deployment and system administration skills.
-3. Professional habits for server troubleshooting, routine maintenance, and client support.
+## What You Will Leave With
 
-**[↑ Back to top](#-table-of-contents)**
+- Hands-on experience deploying, hardening, and maintaining production Linux server environments.
+- A project portfolio demonstrating your deployment and system administration skills.
+- Professional habits for server troubleshooting, routine maintenance, and client support.
 
----
+## Who Should Join?
 
-## 💻 System & Participation Requirements
+This program is designed for beginners who are comfortable using a computer and want practical Linux system administration skills to pursue a freelancing career.
 
-**Participation:**
-- Reliable fiber-optic internet connection
-- [DigitalOcean account](https://digitalocean.com/) and access to a VPS
-- A registered domain or subdomain
-- Verified profiles on relevant freelance marketplaces
-- A mobile messaging device for continuous, client-ready communication
-- Stable fiber-optic internet connection for uninterrupted live sessions
+## Prerequisites
 
-**[↑ Back to top](#-table-of-contents)**
+Before starting, participants need:
 
----
+- An Ubuntu Desktop PC (24.04 or 26.04 LTS).
+- A [DigitalOcean VPS](https://www.digitalocean.com/).
+- A registered domain.
+- Verified freelance marketplace, LinkedIn, and GitHub profiles.
 
-## 🗂 Training Pipeline (90 Sessions)
+## Training Modules — All 90 Sessions
 
-90 live sessions over 6 months (2 hours each, 180 training hours), in four stages:
-
-| Sessions | Stage |
-|---|---|
-| 1–25 | Ubuntu Server and command-line mastery |
-| 26–50 | Production server security and hardening |
-| 51–75 | Web hosting, containers, and infrastructure stacks (Nginx, Docker, DNS, mail, monitoring) |
-| 76–90 | Freelance launch and client acquisition, including your first marketplace proposals |
-
-Click a month to expand its session links.
+The program contains 90 live sessions across six months. Each session is two hours. Expand a month below to access its session materials.
 
 <details>
 <summary><strong>Month 1 — Sessions 01–15</strong></summary>
@@ -214,75 +189,38 @@ Click a month to expand its session links.
 
 </details>
 
-Ready to build your freelancing career? [Join this training](https://forms.gle/hkyz9uR2Z8WVPUPH7).
+## Frequently Asked Questions
 
-**[↑ Back to top](#-table-of-contents)**
+### What is this training, who is it for, and what does it cost?
 
----
+It is a 100% live, freelancer-led online course with no pre-recorded videos. Beginners comfortable with any operating system learn practical Linux system administration through 90 hands-on sessions over six months (180 training hours). The one-time fee is **$599 USD**.
 
-## 💳 Payment Options
+### What do I need before starting?
 
-- [PayPal](https://www.paypal.com/ncp/payment/J5F7BS5QZMWGJ)
-- [bKash](https://shop.bkash.com/school-of-freelancing018907576/pay/bdt60000/cLNdZh)
-- [Wise](https://www.wise.com/)
+You need an Ubuntu Desktop PC (24.04 or 26.04 LTS), a DigitalOcean VPS, a domain, and verified freelance marketplace, LinkedIn, and GitHub profiles.
 
-See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
+### What will I learn?
 
-**[↑ Back to top](#-table-of-contents)**
+The six-month learning path covers Linux and Ubuntu server foundations, production server security and hardening, hosting and DevOps projects, and preparation for freelance client acquisition.
 
----
+### How is the training delivered?
 
-## 🌟 Student Success Story
+All 90 sessions are delivered live online by the instructor. There are no pre-recorded videos. Each session is two hours.
 
-**Rakibul Islam** — Linux Freelancing Training graduate now working as an independent Linux freelancer.
+## Enrollment
 
-- 🌍 [Website](https://www.rakibulinux.com/)
-- 🎥 [YouTube](https://www.youtube.com/@rakibulinux/videos)
-- 💼 [Freelancer](https://www.freelancer.com/u/rakibulinux)
-- 💼 [Upwork](https://www.upwork.com/freelancers/~0153f4b81fd98956f2)
-- :octocat: [GitHub](https://github.com/rakibulinux/)
+**90 live sessions · 6 months · 180 training hours · $599 USD one-time**
 
-**[↑ Back to top](#-table-of-contents)**
+- **Enroll:** [Contact School of Freelancing on Telegram](https://t.me/SchoolOfFreelancingTraining)
+- **Ask a question:** [WhatsApp](https://wa.me/8801748973769)
+- **Official program details:** [Linux Freelancing Training](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
+- **Refund terms:** [Refund Policy](https://schooloffreelancing.com/legal/refund-policy)
 
 ---
 
-## 🌐 Digital Presence
+<div align="center">
 
-| Channel | Link |
-|---|---|
-| LinkedIn | [School Of Freelancing](https://www.linkedin.com/company/school-of-freelancing) |
-| Facebook | [SchoolOfFreelancing](https://www.facebook.com/SchoolOfFreelancing) |
-| Instagram | [@schooloffreelancing](https://www.instagram.com/schooloffreelancing) |
-| Threads | [@schooloffreelancing](https://www.threads.net/@schooloffreelancing) |
-| YouTube | [Video](https://youtu.be/bbJCBn_vUzs) |
-| PiNet Brainstorm | [Project](https://brainstorm.pinet.com/project/66eac4846833d5003cb3ba54) |
+**School Of Freelancing**  
+[schooloffreelancing.com](https://schooloffreelancing.com/)
 
-**[↑ Back to top](#-table-of-contents)**
-
----
-
-## 🚀 Get Started
-
-- ✈️ [Enroll via Telegram](https://t.me/SchoolOfFreelancingTraining)
-- 📱 [Ask a question on WhatsApp](https://wa.me/8801748973769)
-- 📚 [Course page](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training)
-
-**[↑ Back to top](#-table-of-contents)**
-
----
-
-## ❓ Frequently Asked Questions
-
-**What is this training, who is it for, and what does it cost?**
-It is a 100% live, instructor-led online program with no pre-recorded videos: 90 hands-on sessions over 6 months (180 training hours) for a one-time investment of $599 USD. Learners work with Ubuntu Linux and practice production server deployment, security, troubleshooting, automation, monitoring, backups, and migrations. The program also covers presenting Linux services to potential clients through freelance marketplaces and professional channels. See the [Refund Policy](https://schooloffreelancing.com/legal/refund-policy) for refund terms.
-
-**What do I need before starting?**
-You need a DigitalOcean account, a domain or subdomain, verified freelance marketplace profiles, a mobile messaging device, and a stable fiber-optic internet connection. Training uses Ubuntu Linux; specific setup guidance is provided during the program.
-
-**What will I learn?**
-The 90 live sessions build practical skills in Ubuntu Linux system administration, production deployment, security hardening, troubleshooting, automation, monitoring, backups, and migrations. The focus is on real-world server work and developing evidence of practical experience for prospective clients.
-
-**How do I enroll?**
-Contact us via [Telegram](https://t.me/SchoolOfFreelancingTraining) or [WhatsApp](https://wa.me/8801748973769), or [join directly](https://schooloffreelancing.com/freelancing-training/linux-freelancing-training).
-
-**[↑ Back to top](#-table-of-contents)**
+</div>
